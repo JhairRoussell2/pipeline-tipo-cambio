@@ -6,7 +6,6 @@ Pipeline de datos automatizado que extrae tipos de cambio en tiempo real desde u
 
 ## 📸 Vista General
 
-> 📌 **[img1]** — Captura del DAG corriendo en la interfaz de Airflow (vista Graph con las 3 tareas en verde)
 
 ![Pipeline en Airflow](img/img1.png)
 
@@ -26,7 +25,6 @@ API Pública (open.er-api.com)
    Power BI     →  Visualización del historial de datos
 ```
 
-> 📌 **[img2]** — Captura del dashboard completo en Power BI con las visualizaciones
 
 ![Dashboard Power BI](img/img2.png)
 
@@ -84,7 +82,6 @@ Valida y estructura los datos recibidos: filtra valores inválidos, redondea cif
 ### 3. 🟢 Cargar
 Inserta los registros transformados en la tabla `tipo_cambio` de PostgreSQL usando `psycopg2`. Incluye manejo de errores de conexión y rollback automático ante fallos.
 
-> 📌 **[img3]** — Captura de los datos en PostgreSQL con el resultado del SELECT
 
 ![Datos en PostgreSQL](img/img3.png)
 
@@ -148,9 +145,8 @@ CREATE TABLE tipo_cambio (
 
 ## 👨‍💻 Autor
 
-**[Tu nombre]**  
-Ingeniero de Sistemas — UNMSM  
-Especialización en Data Analytics  
+**Jhair Roussell Melendez Blas**  
+Ingeniero de Sistemas — Universidad Nacional Mayor de San Marcos   
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://linkedin.com/in/TU_PERFIL)
-[![GitHub](https://img.shields.io/badge/GitHub-black?style=flat&logo=github)](https://github.com/TU_USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/jhairroussell)
+[![GitHub](https://img.shields.io/badge/GitHub-black?style=flat&logo=github)](https://github.com/JhairRoussell2)
